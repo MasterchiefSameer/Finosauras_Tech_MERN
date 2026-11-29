@@ -205,6 +205,11 @@ class Storage {
     return stmt.get(filingId);
   }
 
+  clearDemoFilings() {
+    const stmt = this.db.prepare("DELETE FROM filings WHERE source = 'DEMO'");
+    return stmt.run();
+  }
+
   close() {
     this.db.close();
   }

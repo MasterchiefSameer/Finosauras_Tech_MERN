@@ -1,9 +1,29 @@
 const WebSocket = require('ws');
 
 class WebSocketFeedManager {
-  constructor() {
+  constructor({ heartbeatIntervalMs = 15000 } = {}) {
     this.clients = new Set();
+    this.heartbeatIntervalMs = heartbeatIntervalMs;
     this.heartbeatInterval = null;
+    this.wss = null;
+  }
+
+  sendSafe(ws, obj) {
+    if (!ws || ws.readyState !== WebSocket.OPEN) {
+      return false;
+    }
+    try {
+      ws.send(typeof obj === 'string' ? obj : JSON.stringify(obj));
+      return true;
+    } catch (_err) {
+      this.clients.delete(ws);
+      try {
+        ws.terminate();
+      } catch (_ignore) {
+        // Ignore secondary termination error
+      }
+      return false;
+    }
   }
 
   attachServer(server) {
@@ -13,20 +33,40 @@ class WebSocketFeedManager {
       this.clients.add(ws);
       ws.isAlive = true;
 
-      // Send immediate welcome/connected event
-      ws.send(
-        JSON.stringify({
-          event: 'CONNECTED',
-          timestamp: new Date().toISOString(),
-          data: {
-            message: 'Connected to Finosauras Live Concall WebSocket Feed (Node.js)',
-            subscribers: this.clients.size,
-          },
-        })
-      );
+      this.sendSafe(ws, {
+        event: 'CONNECTED',
+        timestamp: new Date().toISOString(),
+        data: {
+          message: 'Connected to Finosauras Live Concall WebSocket Feed (Node.js)',
+          subscribers: this.clients.size,
+        },
+      });
 
       ws.on('pong', () => {
         ws.isAlive = true;
+      });
+
+      ws.on('message', (raw) => {
+        ws.isAlive = true;
+        const text = Buffer.isBuffer(raw) ? raw.toString('utf8').trim() : String(raw || '').trim();
+        let isPing = text.toUpperCase() === 'PING';
+        if (!isPing && text.startsWith('{')) {
+          try {
+            const parsed = JSON.parse(text);
+            const msgType = String(parsed.type || parsed.event || '').toUpperCase();
+            isPing = msgType === 'PING';
+          } catch (_err) {
+            isPing = false;
+          }
+        }
+
+        if (isPing) {
+          this.sendSafe(ws, {
+            event: 'HEARTBEAT',
+            timestamp: new Date().toISOString(),
+            data: { subscribers: this.clients.size },
+          });
+        }
       });
 
       ws.on('close', () => {
@@ -38,18 +78,37 @@ class WebSocketFeedManager {
       });
     });
 
-    // Start 15s heartbeat
+    if (this.heartbeatInterval) {
+      clearInterval(this.heartbeatInterval);
+    }
+
     this.heartbeatInterval = setInterval(() => {
-      for (const ws of this.clients) {
+      const heartbeatFrame = JSON.stringify({
+        event: 'HEARTBEAT',
+        timestamp: new Date().toISOString(),
+        data: { subscribers: this.clients.size },
+      });
+
+      for (const ws of Array.from(this.clients)) {
         if (ws.isAlive === false) {
-          ws.terminate();
           this.clients.delete(ws);
+          try {
+            ws.terminate();
+          } catch (_err) {
+            // Ignore termination error
+          }
           continue;
         }
         ws.isAlive = false;
-        ws.ping();
+        try {
+          ws.ping();
+        } catch (_err) {
+          this.clients.delete(ws);
+          continue;
+        }
+        this.sendSafe(ws, heartbeatFrame);
       }
-    }, 15000);
+    }, this.heartbeatIntervalMs);
   }
 
   broadcast(event, data) {
@@ -59,11 +118,13 @@ class WebSocketFeedManager {
       data,
     });
 
-    for (const ws of this.clients) {
-      if (ws.readyState === WebSocket.OPEN) {
-        ws.send(payload);
+    let delivered = 0;
+    for (const ws of Array.from(this.clients)) {
+      if (this.sendSafe(ws, payload)) {
+        delivered += 1;
       }
     }
+    return delivered;
   }
 
   getSubscriberCount() {
@@ -71,8 +132,22 @@ class WebSocketFeedManager {
   }
 
   close() {
-    if (this.heartbeatInterval) clearInterval(this.heartbeatInterval);
-    if (this.wss) this.wss.close();
+    if (this.heartbeatInterval) {
+      clearInterval(this.heartbeatInterval);
+      this.heartbeatInterval = null;
+    }
+    for (const ws of Array.from(this.clients)) {
+      try {
+        ws.terminate();
+      } catch (_err) {
+        // Ignore close cleanup error
+      }
+    }
+    this.clients.clear();
+    if (this.wss) {
+      this.wss.close();
+      this.wss = null;
+    }
   }
 }
 

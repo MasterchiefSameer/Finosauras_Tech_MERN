@@ -1,9 +1,22 @@
+function safeParseJson(raw) {
+  if (!raw) return null;
+  if (typeof raw === 'object') return raw;
+  try {
+    return JSON.parse(raw);
+  } catch (_err) {
+    return null;
+  }
+}
+
 function createFilingController({ storage }) {
   return {
     listFilings(req, res) {
-      const limit = parseInt(req.query.limit, 10) || 50;
-      const status = req.query.status || null;
-      const symbol = req.query.symbol || null;
+      const parsedLimit = parseInt(req.query.limit, 10);
+      const limit = Number.isFinite(parsedLimit)
+        ? Math.min(Math.max(parsedLimit, 1), 500)
+        : 50;
+      const status = req.query.status ? String(req.query.status).trim().toUpperCase() : null;
+      const symbol = req.query.symbol ? String(req.query.symbol).trim().toUpperCase() : null;
 
       const filings = storage.listFilings(limit, status, symbol);
       res.json({
@@ -19,10 +32,13 @@ function createFilingController({ storage }) {
       }
 
       const summary = storage.getSummary(req.params.id);
-      res.json({
+      return res.json({
         filing,
-        summary: summary ? JSON.parse(summary.summary_json) : null,
+        summary: summary ? safeParseJson(summary.summary_json) : null,
         summary_markdown: summary ? summary.summary_markdown : null,
+        model_used: summary ? summary.model_used : null,
+        input_tokens: summary ? summary.input_tokens : 0,
+        output_tokens: summary ? summary.output_tokens : 0,
       });
     },
   };
