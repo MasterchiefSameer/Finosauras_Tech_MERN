@@ -1,0 +1,35 @@
+[
+  {
+    "id": "demo-tcs-q2-fy27",
+    "company_name": "Tata Consultancy Services Ltd",
+    "nse_symbol": "TCS",
+    "bse_scrip": "532540",
+    "sector": "IT",
+    "quarter": "Q2 FY27",
+    "call_date": "2026-10-14",
+    "pdf_filename": "tcs_q2_fy27.pdf",
+    "sample_json_path": "data/sample_outputs/tcs_q2_fy27.json"
+  },
+  {
+    "id": "demo-hdfcbank-q2-fy27",
+    "company_name": "HDFC Bank Ltd",
+    "nse_symbol": "HDFCBANK",
+    "bse_scrip": "500180",
+    "sector": "Banking",
+    "quarter": "Q2 FY27",
+    "call_date": "2026-10-23",
+    "pdf_filename": "hdfcbank_q2_fy27.pdf",
+    "sample_json_path": "data/sample_outputs/hdfcbank_q2_fy27.json"
+  },
+  {
+    "id": "demo-sunpharma-q2-fy27",
+    "company_name": "Sun Pharmaceutical Industries Ltd",
+    "nse_symbol": "SUNPHARMA",
+    "bse_scrip": "524715",
+    "sector": "Pharma",
+    "quarter": "Q2 FY27",
+    "call_date": "2026-11-04",
+    "pdf_filename": "sunpharma_q2_fy27.pdf",
+    "sample_json_path": "data/sample_outputs/sunpharma_q2_fy27.json"
+  }
+]

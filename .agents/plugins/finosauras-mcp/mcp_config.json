@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "gemini-api-docs": {
+      "url": "https://gemini-api-docs-mcp.dev",
+      "tools": {
+        "gemini_search_docs": {
+          "eager": true
+        },
+        "gemini_get_doc": {
+          "eager": true
+        }
+      }
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ]
+    }
+  }
+}

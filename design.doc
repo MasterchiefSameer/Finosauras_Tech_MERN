@@ -1,0 +1,117 @@
+# System Design Document: Finosauras Concall Pipeline (Node.js & React / SQL)
+
+## 1. System Overview
+The Finosauras Concall Pipeline is an unattended, real-time data engineering and intelligence pipeline designed to ingest quarterly earnings call disclosures from Indian stock exchanges (NSE & BSE), extract raw unstructured text from multi-column PDFs, produce zero-hallucination AI summaries with verifiable quotes, and stream updates over WebSockets to an institutional research dashboard.
+
+## 2. Tech Stack Selection & Justification
+
+| Layer | Technology | Justification |
+| :--- | :--- | :--- |
+| **Runtime & Backend** | **Node.js (v20+) + Express.js** | Non-blocking event-driven architecture ideal for streaming, WebSocket connections, and unattended polling daemons. |
+| **Database** | **SQLite (`better-sqlite3`)** | Ultra-fast synchronous execution in WAL mode. Zero setup or external server dependencies for evaluators, with ACID guarantees and native SQL querying. |
+| **HTTP Client & Cookies**| **`axios` + `tough-cookie`** | Session-persistent cookie jar required for NSE/BSE anti-bot cookie-warming and header spoofing. |
+| **PDF Extraction** | **`pdfjs-dist` (Mozilla)** | Coordinate-aware layout parsing (`(x, y)` bounding boxes) ensuring two-column transcript text is not jumbled. |
+| **AI LLM & Grounding** | **`@google/genai` (Gemini 2.5/1.5)** | 1M+ token context window natively accommodating 15–50+ page transcripts in a single pass without truncation, paired with strict JSON schema enforcement. |
+| **Real-Time Feed** | **`ws` (WebSockets)** | Lightweight, standard WebSocket implementation supporting heartbeat checks and broadcasting. |
+| **Frontend Dashboard** | **React + Vite + Lucide Icons** | Instant HMR development, clean component separation, split-pane research reader, and zero-latency WebSocket subscriber. |
+
+---
+
+## 3. Database Schema & Architecture
+
+SQLite database is initialized at `data/pipeline.db` (or `data/demo_pipeline.db` in demo mode) with `PRAGMA journal_mode=WAL` and `PRAGMA foreign_keys=ON`.
+
+### `filings` Table
+Tracks the end-to-end lifecycle of each discovered exchange filing:
+- `id` (TEXT, PRIMARY KEY): Unique filing identifier (e.g. `nse-TCS-2026-10-14`).
+- `company_name` (TEXT NOT NULL)
+- `nse_symbol` (TEXT NOT NULL DEFAULT '')
+- `bse_scrip` (TEXT NOT NULL DEFAULT '')
+- `quarter` (TEXT NOT NULL DEFAULT '')
+- `call_date` (TEXT NOT NULL)
+- `source` (TEXT CHECK IN ('NSE', 'BSE', 'DEMO'))
+- `source_url` (TEXT NOT NULL)
+- `pdf_path` (TEXT NOT NULL DEFAULT '')
+- `status` (TEXT CHECK IN ('DISCOVERED', 'EXTRACTED', 'SUMMARIZING', 'COMPLETED', 'FAILED'))
+- `error_message` (TEXT)
+- `discovered_at` (TIMESTAMP NOT NULL)
+- `processed_at` (TIMESTAMP)
+
+*Indices:*
+- `idx_filings_dedup`: `(call_date, nse_symbol, bse_scrip)` for cross-exchange duplicate elimination.
+- `idx_filings_status`: `(status, discovered_at DESC)` for high-throughput UI filtering.
+
+### `summaries` Table
+Stores validated structured analysis and generated Markdown:
+- `filing_id` (TEXT PRIMARY KEY REFERENCES filings(id) ON DELETE CASCADE)
+- `summary_json` (TEXT NOT NULL): Strict JSON matching Finosauras canonical schema.
+- `summary_markdown` (TEXT NOT NULL): GFM formatted brief.
+- `model_used` (TEXT NOT NULL)
+- `input_tokens` (INTEGER DEFAULT 0)
+- `output_tokens` (INTEGER DEFAULT 0)
+- `created_at` (TIMESTAMP NOT NULL)
+
+---
+
+## 4. End-to-End Application Flow
+
+```text
+[1. WATCH & INGEST]
+   NSE / BSE Announcement APIs
+        │
+        ▼
+   ExchangeSession (Homepage Cookie Warming + Chrome Headers)
+        │
+        ▼
+   Filing Classifier (filters out schedules, audio links, AGMs)
+        │
+        ▼
+   Cross-Exchange Deduplicator (±2 day matching on Symbol/Scrip)
+        │
+        ▼
+   Download PDF & Insert to SQLite ('DISCOVERED') ──► WS Broadcast (FILING_STATUS)
+        │
+[2. PDF EXTRACTION]
+        ▼
+   pdfjs-dist Coordinate-aware Parser (top-down, left-to-right sort)
+        │
+        ▼
+   Clean Header/Footer margins, Page numbers & Ligatures
+        │
+        ▼
+   Speaker Segmentation (Moderator / Management / Analyst)
+        │
+        ▼
+   Word Count Check (<200 words flags link-only notices) ──► Update ('EXTRACTED')
+        │
+[3. AI SUMMARIZATION & GROUNDING]
+        ▼
+   Google GenAI API (Gemini 2.5 Flash with strict JSON Schema)
+        │
+        ▼
+   Deterministic Verifier (filterGroundedMetrics checks numbers against raw text)
+        │
+        ▼
+   GFM Markdown Generator (100% parity with structured JSON)
+        │
+        ▼
+   Save to SQLite ('COMPLETED') ──► WS Broadcast (NEW_SUMMARY)
+        │
+[4. SERVE & STREAM]
+        ▼
+   React Dashboard (Instant WebSocket updates, split-pane reader, offline demo replay)
+```
+
+---
+
+## 5. Security & Authentication Strategy
+- **No API Secrets in Repo:** All API keys (`GEMINI_API_KEY`) and server parameters (`PORT`, `HOST`) reside in `.env`, loaded via `dotenv`. `.env` is permanently excluded via `.gitignore`.
+- **Public Evaluator Access:** Because this assignment is an internal evaluation tool and trading desk dashboard, user authentication is kept minimal or absent by default so evaluators can boot and test immediately with one command (`npm run demo` / `npm run dev`) without login walls.
+
+---
+
+## 6. Testing & Quality Strategy
+1. **Database Sanity:** Verify tables, triggers, and indices under WAL mode.
+2. **Extraction Accuracy:** Test against bundled real PDFs (`TCS`, `HDFC Bank`, `Sun Pharma`), verifying clean speaker turn counts and word density.
+3. **Deterministic Grounding:** Ensure metric verification catches and filters any non-verbatim numbers.
+4. **WebSocket Stress & Replay:** Verify disconnect/reconnect auto-recovery and live demo replay.

@@ -1,0 +1,14 @@
+node_modules/
+.env
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/raw_transcripts/*.pdf
+.DS_Store
+Thumbs.db
+dist/
+build/
+
+# 
+PHASE_PROMPTS.md
+prompts/

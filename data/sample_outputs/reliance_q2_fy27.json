@@ -1,0 +1,187 @@
+{
+  "company_name": "Reliance Industries Ltd",
+  "nse_symbol": "RELIANCE",
+  "bse_scrip": "500325",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-11-01",
+  "overall_sentiment": "positive",
+  "tldr": "Reliance Industries reported its highest-ever consolidated quarterly EBITDA of Rs. 62,409 Crores, up 24% YoY, and a PAT of close to Rs. 30,000 Crores, up 34% YoY, driven primarily by stellar performance in the O2C segment and robust digital services growth. Jio Platforms successfully completed a landmark IPO, debuting as the second most valuable company by market cap. Meanwhile, Reliance Retail continued its strategic investments in online and quick commerce infrastructure, impacting near-term margins while posting broad-based consumption growth.",
+  "management_commentary": [
+    "Consolidated EBITDA reached an all-time high of Rs. 62,409 Crores, up 24% year-on-year, driven heavily by O2C leadership.",
+    "Consolidated PAT crossed the Rs. 30,000 Crore mark at close to Rs. 30,000 Crores, representing a 34% year-on-year increase.",
+    "Jio completed a defining IPO, listing at a 26.7% premium and making it the second most valuable company on the first day of listing.",
+    "Retail performance reflects a conscious, disciplined investment strategy into digital commerce and quick commerce infrastructure, trading off short-term earnings growth for scalable long-term value.",
+    "New energy progress is accelerating, with earnings contribution expected to definitively begin in FY 2028.",
+    "O2C performance is supported by structurally tight global energy balances, higher product cracks, and agile feedstock sourcing across regions."
+  ],
+  "key_metrics": [
+    {
+      "metric_name": "Consolidated EBITDA",
+      "reported_value": "Rs. 62,409 Crores",
+      "period": "Q2 FY27",
+      "yoy_change": "24% up",
+      "qoq_change": null,
+      "evidence_quote": "It was an EBITDA of Rs.62,409 Crores, which is 24% up on a year-on-year basis."
+    },
+    {
+      "metric_name": "Consolidated PAT",
+      "reported_value": "Close to Rs. 30,000 Crores",
+      "period": "Q2 FY27",
+      "yoy_change": "34% up",
+      "qoq_change": null,
+      "evidence_quote": "simultaneously, the PAT also at close to Rs.30,000 Crores, up 34%."
+    },
+    {
+      "metric_name": "O2C EBITDA",
+      "reported_value": "Rs. 25,203 Crores",
+      "period": "Q2 FY27",
+      "yoy_change": "69% higher",
+      "qoq_change": null,
+      "evidence_quote": "Rs.25,203 Crores in terms of O2C EBITDA. As I mentioned, 69% higher"
+    },
+    {
+      "metric_name": "JPL Revenue from Operations",
+      "reported_value": "Rs. 40,475 Crores",
+      "period": "Q2 FY27",
+      "yoy_change": "11.4% increase",
+      "qoq_change": null,
+      "evidence_quote": "Operating revenues of Rs.40,475 Crores, 11.4% year-on-year increase."
+    },
+    {
+      "metric_name": "JPL EBITDA",
+      "reported_value": "Rs. 21,879 Crores",
+      "period": "Q2 FY27",
+      "yoy_change": "16.6% increase",
+      "qoq_change": null,
+      "evidence_quote": "EBITDA showed 16.6% year-on-year increase at Rs.21,879 Crores"
+    },
+    {
+      "metric_name": "Jio ARPU",
+      "reported_value": "Rs. 218.8",
+      "period": "Q2 FY27",
+      "yoy_change": "3.5% growth",
+      "qoq_change": null,
+      "evidence_quote": "Rs.218.8 as ARPU that is a 3.5% growth year-on-year in ARPU without any tariff increases."
+    },
+    {
+      "metric_name": "Jio Total Subscriber Base",
+      "reported_value": "542 million",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "542 million subscribers at the end of the quarter"
+    },
+    {
+      "metric_name": "Reliance Retail Revenue",
+      "reported_value": "Grew at 6.4%",
+      "period": "Q2 FY27",
+      "yoy_change": "6.4%",
+      "qoq_change": null,
+      "evidence_quote": "revenue grew at a rate of 6.4% on a Y-o-Y basis."
+    },
+    {
+      "metric_name": "Reliance Retail EBITDA",
+      "reported_value": "Rs. 6,228 Crores",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "EBITDA of Rs.6,228 Crores."
+    },
+    {
+      "metric_name": "RCPL Revenue",
+      "reported_value": "Rs. 8,266 Crores",
+      "period": "Q2 FY27",
+      "yoy_change": "1.6 times",
+      "qoq_change": null,
+      "evidence_quote": "in Q2, we delivered a revenue of Rs.8,266 Crores, which is 1.6 times year-on-year growth right now."
+    }
+  ],
+  "guidance": [
+    {
+      "topic": "O2C Annualized EBITDA Outlook",
+      "statement": "First half FY27 performance is tracking an annualized EBITDA well over Rs. 80,000 Crores.",
+      "target_range_or_value": "Well over Rs.80,000 Crores",
+      "timeframe": "FY 2027",
+      "evidence_quote": "first half of FY 2027 performance is in our minds tracking annualized EBITDA well over Rs.80,000 Crores"
+    },
+    {
+      "topic": "New Energy Earnings Contribution",
+      "statement": "New energy acceleration will see earnings contribution starting definitively in FY 2028.",
+      "target_range_or_value": null,
+      "timeframe": "FY 2028",
+      "evidence_quote": "New energy, I just wanted to say that it is accelerating and we see the benefit, earnings contribution definitely starting in FY 2028."
+    },
+    {
+      "topic": "Retail Digital Commerce Profitability Inflection",
+      "statement": "Investments in online platforms will become accretive to the bottom line starting next year.",
+      "target_range_or_value": null,
+      "timeframe": "FY 2028",
+      "evidence_quote": "we are quite confident these will start giving us results next year where they will start being accretive to the bottom line as well."
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment_name": "Oil-to-Chemicals (O2C)",
+      "performance_summary": "Led the charge with robust EBITDA supported by tight energy markets, strong fuel cracks, and agile feedstock sourcing.",
+      "reported_metric": "EBITDA Rs. 25,203 Crores, up 69% YoY"
+    },
+    {
+      "segment_name": "Jio Platforms Limited (Digital Services)",
+      "performance_summary": "Continued robust mobility net adds, 5G adoption reaching 300 million customers, and expansion of home and enterprise segments.",
+      "reported_metric": "Revenue Rs. 40,475 Crores, EBITDA Rs. 21,879 Crores"
+    },
+    {
+      "segment_name": "Reliance Retail",
+      "performance_summary": "Delivered broad-based consumption growth despite a shift in the festive calendar, with aggressive expansion in digital commerce and grocery B2C online scale.",
+      "reported_metric": "Revenue growth of 6.4% YoY, EBITDA of Rs. 6,228 Crores"
+    },
+    {
+      "segment_name": "FMCG (RCPL)",
+      "performance_summary": "Achieved significant expansion across daily essentials, beverages led by Campa, and home and personal care categories.",
+      "reported_metric": "Q2 Revenue Rs. 8,266 Crores (1.6x YoY)"
+    },
+    {
+      "segment_name": "Media (JioStar)",
+      "performance_summary": "Digital MAUs reached 440 million (10% YoY growth), supported by strong digital entertainment ad revenue and robust sports viewership.",
+      "reported_metric": "10% YoY revenue growth"
+    },
+    {
+      "segment_name": "Oil and Gas (Exploration & Production)",
+      "performance_summary": "Steady operational quarter with natural declines in KG-D6 offset by elevated oil and gas prices and rising CBM production.",
+      "reported_metric": "EBITDA flat, down 2% YoY"
+    }
+  ],
+  "notable_qa": [
+    {
+      "analyst_name_or_firm": "Probal Sen - ICICI Securities",
+      "question_topic": "Refinery Capacity Disruption and Normalization",
+      "question_summary": "Inquired whether the remaining impacted refining capacity of ~5 million barrels per day across Russia and the Middle East is 6 to 9 months away from normalization.",
+      "management_answer": "Management noted that uncertainty remains extremely high due to ongoing attacks and geopolitical tensions, and they do not see an immediate change in the situation."
+    },
+    {
+      "analyst_name_or_firm": "Jal Irani - Nuvama",
+      "question_topic": "O2C Profit Growth Bifurcation",
+      "question_summary": "Asked to bifurcate the significant O2C profit growth between refining, petrochemicals, and U.S. ethane carriers.",
+      "management_answer": "Management stated it is a combined effect where petrochemicals and secondary unit optimizations (including gasifier margins) contributed significantly, alongside diesel crack improvements and TC fleet freight mitigation."
+    },
+    {
+      "analyst_name_or_firm": "Sanjay Mookim - J.P. Morgan",
+      "question_topic": "New Energy Commissioning Timelines",
+      "question_summary": "Requested an update on the commissioning timeline for the various new energy solar and battery lines.",
+      "management_answer": "Management confirmed that module capacity is targeted to reach 20 gigawatts early next year, with BESS facility commissioning slated for the next calendar half year and cell production ramping up by late next year."
+    },
+    {
+      "analyst_name_or_firm": "Sachin Salgaonkar - Bank of America",
+      "question_topic": "Retail Quick Commerce Investment and IPL Bidding",
+      "question_summary": "Asked about the timeline for retail investment normalization and whether the company is keen on upcoming IPL media rights bidding.",
+      "management_answer": "Management stated that retail quick commerce infrastructure investments are expected to become accretive starting next year, and confirmed strong interest in the IPL bidding subject to disciplined, profitable growth criteria."
+    }
+  ],
+  "risks_and_headwinds": [
+    "Geopolitical turbulence, energy market disruptions, and attacks affecting refining capacity and crude logistics in the Middle East and Russia.",
+    "High crude premiums, elevated freight rates, and increased insurance and logistic costs.",
+    "Uncertainty around Chinese export quotas and structural shift toward EVs and LNG in China impacting demand dynamics.",
+    "High domestic inflation and currency depreciation impacting landed import costs and discretionary consumer demand.",
+    "Price realization caps and under-recovery on petroleum products due to retail prices not fully aligning with international markets."
+  ]
+}

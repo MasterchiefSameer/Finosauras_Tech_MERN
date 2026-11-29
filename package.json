@@ -1,0 +1,17 @@
+{
+  "name": "finosauras-concall-pipeline-node",
+  "version": "1.0.0",
+  "description": "Real-time Indian equity concall ingestion, PDF extraction, grounded AI summarization & WebSocket feed in Node.js/React",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm run dev",
+    "server": "cd server && npm start",
+    "demo": "cd server && node server.js --demo",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

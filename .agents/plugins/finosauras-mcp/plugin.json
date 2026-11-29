@@ -1,0 +1,6 @@
+{
+  "name": "finosauras-mcp",
+  "displayName": "Finosauras Project MCP Bundle",
+  "version": "1.0.0",
+  "description": "Workspace MCP servers for Gemini API SDK documentation and Chrome DevTools live WebSocket/network inspection."
+}

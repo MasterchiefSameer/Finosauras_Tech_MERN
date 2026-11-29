@@ -1,0 +1,124 @@
+{
+  "company_name": "HDFC Bank Ltd",
+  "nse_symbol": "HDFCBANK",
+  "bse_scrip": "500180",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-23",
+  "overall_sentiment": "positive",
+  "tldr": "HDFC Bank reported robust retail and MSME asset momentum in Q2 FY27, with retail disbursements crossing Rs 90,000 crores and total AUM growing 15.3% year-on-year. While net interest margins have touched a bottom at 3.32% due to funding cost impacts, management expressed optimism regarding margin recovery entering an upward interest rate cycle. The call also marked transition remarks from outgoing MD & CEO Sashidhar Jagdishan and incoming MD & CEO Anup Bagchi.",
+  "management_commentary": [
+    "The GDP growth in Q2 FY27 has been better than anticipated, supported by robust retail consumption growth, industrial production, and e-way bill activity.",
+    "Deposits increased 18.8% year-on-year on a reported basis, including a 4 percentage point lift from the special FCNR (B) window which generated record inflows of about $133 billion.",
+    "Retail disbursements accelerated to cross Rs 90,000 crores during Q2 FY27 compared to Rs 76,000 crores in Q1.",
+    "Asset quality remains pristine with GNPA at 1.11% and credit costs low at 44 basis points, translating to an ROA of 1.8% and quarterly PAT of Rs 19.5 billion excluding trading gains."
+  ],
+  "key_metrics": [
+    {
+      "metric_name": "Deposits growth",
+      "reported_value": "18.8%",
+      "period": null,
+      "yoy_change": "18.8% year-on-year",
+      "qoq_change": null,
+      "evidence_quote": "Deposits increased 18.8% year-on-year on a reported basis, including a 4 percentage point lift from special FCNR (B) window."
+    },
+    {
+      "metric_name": "Retail CASA growth",
+      "reported_value": "11.2%",
+      "period": null,
+      "yoy_change": "11.2% year-on-year",
+      "qoq_change": null,
+      "evidence_quote": "And within this, retail CASA growth was about 11.2% year-on-year compared to 9% a year ago"
+    },
+    {
+      "metric_name": "Total AUM growth",
+      "reported_value": "15.3%",
+      "period": null,
+      "yoy_change": "15.3% year-on-year",
+      "qoq_change": null,
+      "evidence_quote": "Total AUM grew 15.3% year-on-year, including a 1.9% impact of FCNR (B) leverage"
+    },
+    {
+      "metric_name": "Retail disbursements",
+      "reported_value": "Rs 90,000 crores",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "The pace of retail disbursements is accelerating and has crossed Rs 90,000 crores during Q2 FY27 as against Rs 76,000 crores in Q1 of this year."
+    },
+    {
+      "metric_name": "GNPA",
+      "reported_value": "1.11%",
+      "period": null,
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "Our asset quality remains pristine, with GNPA at 1.11%, 13 basis points lower than year-on-year."
+    },
+    {
+      "metric_name": "Credit costs",
+      "reported_value": "44 basis points",
+      "period": null,
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "Credit costs remain low at 44 basis points, the risk weights to total assets at 69%."
+    },
+    {
+      "metric_name": "ROA",
+      "reported_value": "1.8%",
+      "period": null,
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "The bank's well-balanced performance translated to ROA of 1.8%, which has been the range that we've been there for a very long time"
+    },
+    {
+      "metric_name": "Quarterly PAT",
+      "reported_value": "Rs 19.5 billion",
+      "period": null,
+      "yoy_change": "12.7%",
+      "qoq_change": null,
+      "evidence_quote": "quarterly PAT of Rs 19.5 billion, which is a growth of 12.7% approximately if you exclude the trading gains."
+    }
+  ],
+  "guidance": [],
+  "segment_performance": [
+    {
+      "segment_name": "Retail Assets ex-agri",
+      "performance_summary": "EOP loan growth has accelerated, reflecting rising momentum in retail portfolio.",
+      "reported_metric": "11.2% annual growth as of September 2026"
+    },
+    {
+      "segment_name": "MSME and Mid-Market Business",
+      "performance_summary": "Growth momentum improving rapidly, aided by ECLGS 5.0 scheme disbursals.",
+      "reported_metric": "23.5% year-on-year EOP loan growth as of September 2026"
+    },
+    {
+      "segment_name": "Corporate Bank",
+      "performance_summary": "Sequentially grew during the quarter and maintained healthy year-on-year growth.",
+      "reported_metric": "16.4% year-on-year"
+    }
+  ],
+  "notable_qa": [
+    {
+      "analyst_name_or_firm": "Mahrukh Adajania from Tara Capital Partners",
+      "question_topic": "Retail deposit proportion and agri book impact",
+      "question_summary": "Asked when the proportion of retail deposits will inch up and if droughts impacted small business or agri loans.",
+      "management_answer": "Management stated that extraordinary outflows masked underlying retail momentum, and distribution maturity will support future retail growth. On agri, Kaizad Bharucha noted kharif sowing remained nearly constant with only a 1.5% to 2% drop and GNPA on agri has remained steady."
+    },
+    {
+      "analyst_name_or_firm": "Kunal Shah from Citi",
+      "question_topic": "Margin trends and interest expense drivers",
+      "question_summary": "Queried why NIMs declined despite subdued corporate growth and what drove sequential absolute interest expense higher.",
+      "management_answer": "Management explained that cost of funds remained flat at 4.4% sequentially, but the mix of time deposits from FCNR inflows outweighed back-book repricing benefits. Management also noted Q2 is expected to be the bottom for margins, with an upward trajectory ahead."
+    },
+    {
+      "analyst_name_or_firm": "Nitin Aggarwal from Motilal Oswal",
+      "question_topic": "Employee headcount trends and liability growth",
+      "question_summary": "Asked about future manpower hiring run rates and how to accelerate liability growth given LCR and CD ratio constraints.",
+      "management_answer": "Management stated that technology investments and AI adoption will allow the bank to maintain staff counts while shifting more personnel to frontline customer-facing roles. On liabilities, management noted that extraordinary one-off outflows created a temporary drag, but underlying core deposit momentum remains strong."
+    }
+  ],
+  "risks_and_headwinds": [
+    "Extraordinary one-off deposit outflows masking underlying core momentum",
+    "Lag in cost of funds relative to faster asset repricing in prior down-rate cycle impacting net interest margins",
+    "Potential high impact of draft insurance policy commission rate cuts on bancassurance income"
+  ]
+}

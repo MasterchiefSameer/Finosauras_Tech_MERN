@@ -1,0 +1,155 @@
+{
+  "company_name": "Tata Motors Ltd",
+  "nse_symbol": "TATAMOTORS",
+  "bse_scrip": "500570",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-11-19",
+  "overall_sentiment": "cautious",
+  "tldr": "Tata Motors reported Q2 FY27 consolidated revenue of approximately Rs. 96,000 Cr to Rs. 97,000 Cr, up 34% year-on-year, with an EBITDA margin of 6.2% and EBIT margin of 1.1%. While domestic PV demand and EV volumes reached record highs, JLR faced significant headwinds from market deterioration in China, negative country and product mix, and elevated commodity pressures, prompting management to revise JLR's FY27 guidance.",
+  "management_commentary": [
+    "Consolidated revenue for TMPV Group was ~96,000Cr, close to Rs. 97,000 Cr, up 34% year-on-year.",
+    "We also recognized exceptional charges of Rs. 6,700 Cr this quarter, reflecting some of the difficult but necessary actions we've taken at JLR to position it for stronger long-term financial performance.",
+    "Average monthly offtakes were 67,000 units on an average in Q2, up 40% year-on-year, with the Vahan market share at 14.3%.",
+    "In EVs specifically, we grew by 90% year-on-year while sustaining our market leadership. And we strengthened our market share by nearly 380 bps quarter-on-quarter to 43% even as the competitive intensity increased.",
+    "JLR wholesales were down 45% year-over-year in that quarter and 36% down year-to-date in China.",
+    "We have committed to save GBP 1.7 billion over two years and are making good progress on our cost missions on ex-works, on warranty and on structural costs."
+  ],
+  "key_metrics": [
+    {
+      "metric_name": "Consolidated Revenue",
+      "reported_value": "~96,000Cr, close to Rs. 97,000 Cr",
+      "period": "Q2 FY27",
+      "yoy_change": "up 34% year-on-year",
+      "qoq_change": null,
+      "evidence_quote": "Consolidated revenue for TMPV Group was ~96,000Cr, close to Rs. 97,000 Cr, up 34% year-on-year."
+    },
+    {
+      "metric_name": "EBITDA Margin",
+      "reported_value": "6.2%",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "EBITDA margin was 6.2%, EBIT margin 1.1%, and PBT before exceptional items stood at around Rs. 400 Cr."
+    },
+    {
+      "metric_name": "EBIT Margin",
+      "reported_value": "1.1%",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": "moved from 2.4% to 1.1%",
+      "evidence_quote": "Sequentially, EBIT margins moved from 2.4% to 1.1% as adverse mix at JLR and continuing commodity pressures in India weighed on margins."
+    },
+    {
+      "metric_name": "Consolidated Net Debt",
+      "reported_value": "~Rs. 51,000 Cr",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "Our consolidated net debt closed at ~Rs. 51,000 Cr at the end of the quarter, which also includes some working capital buildup for new launches at JLR."
+    },
+    {
+      "metric_name": "Domestic Revenue",
+      "reported_value": "Rs. 20,000 Cr",
+      "period": "Q2 FY27",
+      "yoy_change": "up 50% year-on-year",
+      "qoq_change": null,
+      "evidence_quote": "Revenue touched a record Rs. 20,000 Cr in the quarter, up 50% year-on-year."
+    },
+    {
+      "metric_name": "H1 Free Cash Flow",
+      "reported_value": "about Rs. 2,000 Cr",
+      "period": "H1",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "H1 free cash f low was positive at about Rs. 2,000 Cr, aided by favorable working capital and receipt of last year's PLI cash release."
+    },
+    {
+      "metric_name": "JLR Revenue",
+      "reported_value": "GBP 5.9 billion",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": "flat versus Q1",
+      "evidence_quote": "We sold 82,000 units in the quarter with revenue of GBP 5.9 billion. This is flat versus Q1, but significantly up on Q2 last year."
+    }
+  ],
+  "guidance": [
+    {
+      "topic": "Consolidated Net Debt",
+      "statement": "Expect to close the year with lower net debt as working capital unwinds.",
+      "target_range_or_value": "around Rs. 47,000 Cr",
+      "timeframe": "FY27",
+      "evidence_quote": "We expect to close the year lower at around Rs. 47,000 Cr as some of that unwinds."
+    },
+    {
+      "topic": "JLR EBIT Guidance",
+      "statement": "Updated guidance for JLR EBIT range following market shifts and China volume stress.",
+      "target_range_or_value": "2% to 3% range",
+      "timeframe": "FY27",
+      "evidence_quote": "so we will have to change our FY27 guidance, now expecting EBIT in the 2% to 3% range and cash outflow of circa GBP 1.25 billion."
+    },
+    {
+      "topic": "JLR Cash Outflow Guidance",
+      "statement": "Expected cash outflow for JLR for the full year.",
+      "target_range_or_value": "circa GBP 1.25 billion",
+      "timeframe": "FY27",
+      "evidence_quote": "so we will have to change our FY27 guidance, now expecting EBIT in the 2% to 3% range and cash outflow of circa GBP 1.25 billion."
+    },
+    {
+      "topic": "JLR EBITDA and Cash Generation",
+      "statement": "Targeting double-digit EBITDA and cash generation as new vehicles drive performance.",
+      "target_range_or_value": "double-digit EBITDA",
+      "timeframe": "FY28",
+      "evidence_quote": "we are targeting double-digit EBITDA and cash generation in FY28 and aim to return to net cash by the end of FY30 as these amazing new product launches start to drive through."
+    },
+    {
+      "topic": "Domestic Capex Guidance",
+      "statement": "Total Capex for the domestic business as a percentage of revenue.",
+      "target_range_or_value": "6% to 7% of the revenue",
+      "timeframe": "FY27",
+      "evidence_quote": "So we don't give a specific number, but just to give you guidance, it will be between 6% to 7% of the revenue."
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment_name": "TMPV Domestic Business",
+      "performance_summary": "Industry demand remained robust with average monthly offtakes at 67,000 units and domestic market share at 14.3%. Alternate powertrains accounted for more than half of volumes.",
+      "reported_metric": "14.3% market share"
+    },
+    {
+      "segment_name": "Electric Vehicles (EV)",
+      "performance_summary": "Delivered highest-ever quarterly volumes with average monthly offtake of 16,000 units. Market share rose to 43% with EV penetration at 23%.",
+      "reported_metric": "43% market share"
+    },
+    {
+      "segment_name": "JLR Business",
+      "performance_summary": "Sold 82,000 units in the quarter. Range Rover and Defender saw strong delivery, whereas China wholesales dropped significantly by 45% year-over-year.",
+      "reported_metric": "82,000 units sold"
+    }
+  ],
+  "notable_qa": [
+    {
+      "analyst_name_or_firm": "Kapil",
+      "question_topic": "EV Bookings, Wait Periods, and PLI Coverage",
+      "question_summary": "Asked about the percentage of bookings coming from EVs, dealer wait periods, and details around PLI.",
+      "management_answer": "Management stated that roughly 30% of bookings are EVs and 40% to 45% of pending bookings are EVs. EV inventory is around 10 days. Cumulative PLI accruals in H1 were about Rs. 830 Cr, with Q2 being about Rs. 530 Cr."
+    },
+    {
+      "analyst_name_or_firm": "Raghu",
+      "question_topic": "Commodity Impact and Pricing Strategy",
+      "question_summary": "Asked about commodity expectations in Q3 and pricing hike strategy.",
+      "management_answer": "Management noted continued commodity pressures in steel, rubber, and copper in Q3, with price hikes planned in Q4 and potentially in Q3, while balancing frequency to protect demand."
+    },
+    {
+      "analyst_name_or_firm": "Kumar Rakesh",
+      "question_topic": "JLR Cash Flow Turnaround and China Competition",
+      "question_summary": "Asked about the drivers of FCF turnaround in FY28 and the impact of Chinese OEMs gaining share.",
+      "management_answer": "Management explained that FCF turnaround will be driven by rising EBITDA from new vehicle launches combined with peaking and subsequently declining investment levels, while emphasizing protection of intellectual property against global competitors."
+    }
+  ],
+  "risks_and_headwinds": [
+    "Elevated commodity pressures in steel, rubber, and copper and periodic FX resets.",
+    "Sharp decline and severe competitive intensity in the China market affecting JLR wholesales.",
+    "Geopolitical conflicts impacting MENA demand and logistics.",
+    "Pressure on residual values at the lower end of the JLR portfolio."
+  ]
+}

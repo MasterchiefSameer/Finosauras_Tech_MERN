@@ -1,0 +1,171 @@
+{
+  "company_name": "Sun Pharmaceutical Industries Ltd",
+  "nse_symbol": "SUNPHARMA",
+  "bse_scrip": "524715",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-11-04",
+  "overall_sentiment": "positive",
+  "tldr": "Sun Pharma reported strong consolidated financials for Q2 FY27 with sales growing 11.8% YoY to INR1,61,000 million and robust performance in the India business, while managing short-term lenalidomide erosion in the US and preparing for the pending Organon acquisition. Gross margins improved to 80.8% driven by product mix and currency tailwinds, and net cash stood at USD3.3 billion.",
+  "management_commentary": [
+    "During the second quarter of FY27, sales were at INR1,61,000 million, registering a growth of 11.8% vis-a-vis Q2 FY26.",
+    "Gross margin was at 80.8% for the quarter, higher than the same period last year, largely on account of a better product mix and favorable currency tailwinds.",
+    "EBITDA for the quarter was INR47,439 million, an increase of 4.8% over Q2 last year, with EBITDA margins coming in at 29.3%.",
+    "Reported net profit after tax for Q2 FY27 was INR19,885 million, while adjusted net profit for the quarter was INR31,620 million, and EPS was INR8.3 per share.",
+    "Balance sheet continues to be strong with a net cash of USD3.3 billion at the consolidated level.",
+    "Innovative Medicines sales were up 6.9% to reach USD356 million, accounting for 21.1% of Sun sales for the quarter.",
+    "Ilumya is now approved in the US for the treatment of adults with active psoriatic arthritis, with a soft launch planned in November.",
+    "India formulations sales were INR55,523 million for the quarter, recording a growth of 17.3% and accounting for 34.5% of total consolidated sales.",
+    "Integration planning for the Organon acquisition continues to progress, on track to close in Q4 of FY27.",
+    "Consolidated R&D investments for Q2 FY27 stood at INR7,784 million or 4.8% of sales."
+  ],
+  "key_metrics": [
+    {
+      "metric_name": "Sales",
+      "reported_value": "INR1,61,000 million",
+      "period": "Q2 FY27",
+      "yoy_change": "11.8%",
+      "qoq_change": null,
+      "evidence_quote": "During the second quarter of FY27, sales were at INR1,61,000 million, registering a growth of 11.8% vis-a-vis Q2 FY26."
+    },
+    {
+      "metric_name": "Gross Margin",
+      "reported_value": "80.8%",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "Gross margin was at 80.8% for the quarter, higher than the same period last year, largely on account of a better product mix and favorable currency tailwinds."
+    },
+    {
+      "metric_name": "EBITDA",
+      "reported_value": "INR47,439 million",
+      "period": "Q2 FY27",
+      "yoy_change": "4.8%",
+      "qoq_change": null,
+      "evidence_quote": "EBITDA for the quarter was INR47,439 million, an increase of 4.8% over Q2 last year."
+    },
+    {
+      "metric_name": "EBITDA Margin",
+      "reported_value": "29.3%",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "EBITDA margins came in at 29.3%."
+    },
+    {
+      "metric_name": "Reported Net Profit After Tax",
+      "reported_value": "INR19,885 million",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "Reported net profit after tax for Q2 FY27 was INR19,885 million, while adjusted net profit for the quarter was INR31,620 million."
+    },
+    {
+      "metric_name": "Adjusted Net Profit",
+      "reported_value": "INR31,620 million",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "Reported net profit after tax for Q2 FY27 was INR19,885 million, while adjusted net profit for the quarter was INR31,620 million."
+    },
+    {
+      "metric_name": "EPS",
+      "reported_value": "INR8.3 per share",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "EPS for the quarter was INR8.3 per share."
+    },
+    {
+      "metric_name": "Net Cash",
+      "reported_value": "USD3.3 billion",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "Balance sheet continues to be strong with a net cash of USD3.3 billion at the consolidated level."
+    },
+    {
+      "metric_name": "First Half Sales",
+      "reported_value": "INR3,12,836 million",
+      "period": "H1 FY27",
+      "yoy_change": "11%",
+      "qoq_change": null,
+      "evidence_quote": "For the first half, sales were at INR3,12,836 million, registering a growth of 11% over the first half last year."
+    },
+    {
+      "metric_name": "First Half EBITDA",
+      "reported_value": "INR91,616 million",
+      "period": "H1 FY27",
+      "yoy_change": "3.8%",
+      "qoq_change": null,
+      "evidence_quote": "EBITDA for the first half was INR91,616 million, registering a growth of 3.8% over the first half of last year."
+    }
+  ],
+  "guidance": [
+    {
+      "topic": "FY27 Revenue Guidance",
+      "statement": "Management will stick to the high single digit top line growth guidance given at the beginning of the year.",
+      "target_range_or_value": null,
+      "timeframe": "FY27",
+      "evidence_quote": "Regarding the guidance, I think we'll stick to what guidance we have given at the beginning of the year."
+    },
+    {
+      "topic": "R&D Spend Guidance",
+      "statement": "Management expects R&D spend to significantly ramp up in subsequent quarters to meet overall guidance.",
+      "target_range_or_value": "6% to 7%",
+      "timeframe": "FY27",
+      "evidence_quote": "So what I said is that we expect the R&D spend to significantly ramp up in the subsequent quarter. And our expectation is that as that ramps up, we should be able to meet the overall guidance that we've shared with people."
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment_name": "Global Innovative Medicines",
+      "performance_summary": "Innovative Medicines sales were up 6.9% driven by growth across US and ex-US markets, notably Ilumya (ex-US), Cequa, and Odomzo.",
+      "reported_metric": "USD356 million"
+    },
+    {
+      "segment_name": "India Formulations",
+      "performance_summary": "India formulations sales recorded strong volume-led growth and outperformed the Indian Pharmaceutical Market.",
+      "reported_metric": "INR55,523 million"
+    },
+    {
+      "segment_name": "US Business",
+      "performance_summary": "US business sales declined by 8.2% largely due to lenalidomide erosion, though it grew 6.5% sequentially.",
+      "reported_metric": "USD455 million"
+    },
+    {
+      "segment_name": "Emerging Markets",
+      "performance_summary": "Formulation revenue in Emerging Markets grew by 7.6% over Q2 last year, with constant currency growth of 7.4%.",
+      "reported_metric": "USD350 million"
+    },
+    {
+      "segment_name": "Rest of the World",
+      "performance_summary": "Rest of the World formulation revenues were higher than Q2 last year.",
+      "reported_metric": "USD241 million"
+    }
+  ],
+  "notable_qa": [
+    {
+      "analyst_name_or_firm": "Dr. Kunal Dhamesha with Macquarie Capital",
+      "question_topic": "Ilumya slowdown and interventions",
+      "question_summary": "Asked about the drivers behind the slowdown of Ilumya in the US, interventions taken, and timeline for recovery.",
+      "management_answer": "Management stated they identified key factors leading to the slowdown, put key interventions in place, and anticipate returning Ilumya to typical growth patterns over the next few quarters, aided by the psoriatic arthritis launch."
+    },
+    {
+      "analyst_name_or_firm": "Neha Manpuria with Bank of America",
+      "question_topic": "Specialty launches contribution and Ilumya psoriatic arthritis uptake",
+      "question_summary": "Inquired when meaningful contribution from Leqselvi and Unloxcyt will be seen, and whether psoriatic arthritis adoption will be faster given existing Ilumya presence.",
+      "management_answer": "Management highlighted recent positive NCCN guideline updates and long-term data for Unloxcyt and Leqselvi as catalysts, and noted that psoriatic arthritis benefits from existing HCP-administered profile and sales force reach extension into rheumatologists."
+    },
+    {
+      "analyst_name_or_firm": "Vishal Manchanda with Systematix",
+      "question_topic": "Assam plant ophthalmic products media report",
+      "question_summary": "Asked if media reports regarding the Indian drug regulator asking Sun Pharma to discontinue production of ophthalmic products from its Assam plant are true.",
+      "management_answer": "Management clarified that 11 ophthalmology products were voluntarily recalled, and a voluntary temporary cessation of manufacturing activities was initiated, with the Indian regulator kept informed."
+    }
+  ],
+  "risks_and_headwinds": [
+    "Erosion of lenalidomide sales impacting US business revenue growth.",
+    "Slowdown in Ilumya business in the US during the quarter.",
+    "Uncertainties related to clinical trial subject recruitment affecting R&D spend timing."
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "company_name": "Tata Consultancy Services Ltd",
+  "nse_symbol": "TCS",
+  "bse_scrip": "532540",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-14",
+  "overall_sentiment": "positive",
+  "tldr": "Tata Consultancy Services delivered a resilient second quarter for FY2027 with revenue reaching ₹73,188 crore, growing 2.8% year-on-year in constant currency. AI services emerged as a major growth engine, crossing $3.1 billion in annualized revenue and representing over 10% of total revenue. Despite near-term margin headwinds from strategic investments, M&A integration, and higher subcontractor costs, management remains confident in long-term demand and sustainable growth.",
+  "management_commentary": [
+    "Sustained growth momentum during the quarter despite a selective and uneven environment, with total revenue reaching ₹73,188 crore.",
+    "International revenue grew 1.2% sequentially in constant currency with all international markets registering sequential growth led by the United Kingdom.",
+    "Order book remained healthy with a TCV of US$9.6 billion for the quarter, excluding the Porsche and Best Buy deals.",
+    "Annualized AI revenue reached $3.1 billion and crossed 10% of overall company revenue.",
+    "Operating margins remained stable sequentially at 24%, driven by disciplined cost management while prioritizing strategic growth investments.",
+    "LTM attrition in IT services reduced by 30 basis points sequentially to 13.3%, with total workforce reaching 598,056 associates."
+  ],
+  "key_metrics": [
+    {
+      "metric_name": "Revenue",
+      "reported_value": "₹73,188 crore",
+      "period": "Q2 FY27",
+      "yoy_change": "11.2%",
+      "qoq_change": "1.3%",
+      "evidence_quote": "Our quarterly revenue was ₹73,188 crore, a growth of 1.3% sequentially and 11.2% on a year-on-year basis."
+    },
+    {
+      "metric_name": "Constant Currency Revenue Growth",
+      "reported_value": "2.8% YoY and 0.5% QoQ",
+      "period": "Q2 FY27",
+      "yoy_change": "2.8%",
+      "qoq_change": "0.5%",
+      "evidence_quote": "In constant currency, revenue grew 0.5% sequentially and 2.8% year-on-year."
+    },
+    {
+      "metric_name": "Operating Margin",
+      "reported_value": "24%",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": "stable sequentially",
+      "evidence_quote": "Our operating margins remained stable sequentially at 24%."
+    },
+    {
+      "metric_name": "Net Margin",
+      "reported_value": "19%",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "Our net margins for the quarter were 19%."
+    },
+    {
+      "metric_name": "TCV",
+      "reported_value": "US$9.6 billion",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "TCV for the quarter was US$9.6 billion."
+    },
+    {
+      "metric_name": "Annualized AI Revenue",
+      "reported_value": "$3.1 billion",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": null,
+      "evidence_quote": "Annualized AI revenue reached $3.1 billion and crossed 10% of our overall revenue."
+    },
+    {
+      "metric_name": "DSO",
+      "reported_value": "74 days",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": "constant sequentially in dollar terms",
+      "evidence_quote": "DSO stood at 74 days, constant sequentially in dollar terms."
+    },
+    {
+      "metric_name": "LTM IT Services Attrition",
+      "reported_value": "13.3%",
+      "period": "Q2 FY27",
+      "yoy_change": null,
+      "qoq_change": "reduced by 30 basis points sequentially",
+      "evidence_quote": "LTM attrition in IT services reduced by 30 basis points sequentially to 13.3%."
+    }
+  ],
+  "guidance": [],
+  "segment_performance": [
+    {
+      "segment_name": "BFSI",
+      "performance_summary": "Strongest large vertical and largest contributor to growth, showing broad-based momentum across banking, capital markets, and insurance.",
+      "reported_metric": "2.5% sequential and 3.9% year-on-year growth in constant currency"
+    },
+    {
+      "segment_name": "Manufacturing",
+      "performance_summary": "Improved demand around factory automation, engineering productivity, supply chain resilience, and industrial AI.",
+      "reported_metric": "3.1% sequentially and 4.2% year-on-year"
+    },
+    {
+      "segment_name": "Technology and Services",
+      "performance_summary": "Growth driven by enterprise software, technology products, engineering, cloud modernization, and digital transformation.",
+      "reported_metric": "3.1% sequentially and 4.8% year-on-year"
+    },
+    {
+      "segment_name": "Consumer Business",
+      "performance_summary": "Retail and consumer products remained sensitive to inflation, energy costs, and selective consumer spending.",
+      "reported_metric": "Declined by 0.7% sequentially and 1% year-on-year"
+    },
+    {
+      "segment_name": "Life Sciences and Healthcare",
+      "performance_summary": "Stable demand supported by compliance, clinical and research platforms, and AI-enabled drug discovery.",
+      "reported_metric": "Grew 0.3% sequentially"
+    },
+    {
+      "segment_name": "Energy, Resources and Utilities",
+      "performance_summary": "Saw a slight sequential decline while grid modernization and asset optimization remain relevant.",
+      "reported_metric": "Declined 0.5% sequentially"
+    }
+  ],
+  "notable_qa": [
+    {
+      "analyst_name_or_firm": "Sudheer Guntupalli - Kotak Mahindra Asset Management",
+      "question_topic": "International growth momentum and AI deflation",
+      "question_summary": "Asked whether international business momentum will continue and if AI deflation impact is fully offset by new opportunities.",
+      "management_answer": "Management stated they are confident that growth momentum will continue on a medium-term basis based on strong TCV and pipelines, and while AI causes productivity deflation, it also opens up modernization and vendor consolidation opportunities."
+    },
+    {
+      "analyst_name_or_firm": "Ravi Menon - Axis Capital",
+      "question_topic": "India revenue drop and client metric changes",
+      "question_summary": "Inquired about the decline in India revenue and drop in large client buckets.",
+      "management_answer": "Management explained that India revenue had a project deferral which will likely be reinstated in subsequent quarters, and the client band drop was primarily driven by currency exchange movements rather than structural issues."
+    },
+    {
+      "analyst_name_or_firm": "Ruchi Mukhija - ICICI Securities",
+      "question_topic": "AI substitution vs incremental spending and margin impacts",
+      "question_summary": "Asked whether AI is substituting traditional revenue and how to think about margins with upcoming acquisitions like MHP and Best Buy GCC.",
+      "management_answer": "Management noted AI is a net new driver becoming pervasive across transformations, and acknowledged that second-half headwinds like MHP dilution (~50 bps) and furloughs will make margin expansion an uphill endeavor while they endeavor to inch up margins."
+    }
+  ],
+  "risks_and_headwinds": [
+    "Macro environment remains selective and uneven with discretionary programs under scrutiny.",
+    "Consumer and retail sector affected by inflation, energy costs, and selective spending.",
+    "Acquisition-related dilutions (particularly MHP) expected to impact margins by about 50 basis points.",
+    "Normal furlough seasonality and ongoing ecosystem investments acting as near-term headwinds."
+  ]
+}
