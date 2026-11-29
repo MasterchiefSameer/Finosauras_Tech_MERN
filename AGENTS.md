@@ -37,7 +37,7 @@ Each module has one job. Ask before moving a responsibility to a different modul
 - **REST API, Coordinator & Controllers:** `server/server.js` bootstraps HTTP/WS and `server/services/coordinator.service.js` (unattended Watch -> Extract -> Summarize -> Broadcast daemon); `server/app.js`, `server/routes/`, and `server/controllers/` expose `/api/health`, `/api/companies`, `/api/filings`, `/api/filings/:id`, `/api/summaries/:id`, and `/api/demo/replay`.
 - **Offline Demo:** `server/services/demo.service.js` replays bundled PDFs in `data/samples/` and verified outputs in `data/sample_outputs/` into `data/demo_pipeline.db` without internet or API keys.
 - **Server Tests:** `server/tests/{watcher,extractor,summarizer,server}.test.js` run the Node test suite for concall filtering, deduplication, cookie/retry handling, SQLite storage, two-column PDF coordinate sorting, speaker segmentation, numeric grounding, REST APIs, `/ws/feed` heartbeats, and offline demo streaming.
-- **Research Desk UI:** `client/src/` renders the live WebSocket connection pill, company/filing queue sidebar with lifecycle badges, and split-pane reader (`Structured Brief`, `Markdown`, `Raw JSON` with verbatim `evidence_quote` toggles).
+- **Research Desk UI:** `client/src/` (`hooks/useConcallFeed.js`, `components/{TopBar,FilingSidebar,SummaryReader}.jsx`, `index.css` custom properties) renders the live `/ws/feed` connection pill, 10-company watchlist & lifecycle queue sidebar, and split-pane dossier (`Structured brief`, `Markdown`, `Raw JSON` with verbatim `evidence_quote` citation drawers).
 
 ## Rules
 
