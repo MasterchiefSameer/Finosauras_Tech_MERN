@@ -68,12 +68,21 @@ const DEFAULT_WATCHLIST = [
   },
 ];
 
+function resolveGeminiModel(rawModel) {
+  const cleaned = String(rawModel || '').trim();
+  if (!cleaned || /^gemini-(1\.5|2\.0|2\.5)/i.test(cleaned)) {
+    return 'gemini-4-hydrogen';
+  }
+  return cleaned;
+}
+
 const config = {
   port: parseInt(process.env.PORT, 10) || 8000,
   host: process.env.HOST || '127.0.0.1',
   pollIntervalSeconds: Math.max(15, parseInt(process.env.POLL_INTERVAL_SECONDS, 10) || 30),
   geminiApiKey: process.env.GEMINI_API_KEY || '',
-  geminiModel: process.env.GEMINI_MODEL || 'gemini-2.5-flash',
+  geminiModel: resolveGeminiModel(process.env.GEMINI_MODEL),
+  resolveGeminiModel,
   projectRoot: path.resolve(__dirname, '../..'),
   dataDir: path.resolve(__dirname, '../../data'),
   rawTranscriptsDir: path.resolve(__dirname, '../../data/raw_transcripts'),

@@ -175,7 +175,7 @@ class Storage {
         ? summary.summary_json
         : JSON.stringify(summary.summary_json),
       summary_markdown: summary.summary_markdown || '',
-      model_used: summary.model_used || 'gemini-2.5-flash',
+      model_used: summary.model_used || 'gemini-4-hydrogen',
       input_tokens: summary.input_tokens || 0,
       output_tokens: summary.output_tokens || 0,
       created_at: summary.created_at || new Date().toISOString(),

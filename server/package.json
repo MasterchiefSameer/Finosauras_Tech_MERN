@@ -7,7 +7,7 @@
     "start": "node server.js",
     "dev": "nodemon server.js",
     "demo": "node server.js --demo",
-    "test": "node --test tests/watcher.test.js tests/extractor.test.js"
+    "test": "node --test tests/watcher.test.js tests/extractor.test.js tests/summarizer.test.js"
   },
   "keywords": [],
   "author": "",
